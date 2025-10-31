@@ -51,9 +51,9 @@ public class NetworkingDefault: NetworkConformable {
     }
     
     
-    public func dataRequest<T>(router: any NetworkingRouter, type: T.Type) async -> Result<T, NetworkingError> {
-        .failure(.init("No DATA", code: 0))
-    }
+//    public func dataRequest<T>(router: any NetworkingRouter, type: T.Type) async -> Result<T, NetworkingError> {
+//        .failure(.init("No DATA", code: 0))
+//    }
     
     public func dataRequest<O>(router: any NetworkingRouter, type: O.Type) async  -> NetworkResult<O> where O : Decodable {
         await createAndPerformRequest(router, multipart: [], isForceMultiPart: false)
